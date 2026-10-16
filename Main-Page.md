@@ -3,7 +3,7 @@
 ![alt](https://static.wikitide.net/raevyxwiki/9/9a/Voli_vs._Rae.png)
 The official wiki for Saint's Dragons: Bedrock Edition. Curated by yours truly: Leonard Saint. Enjoy your stay.
 
-## *This wiki may contain spoilers.*
+*This wiki may contain spoilers.*
 
 # Mod Information
 Adds animated dragons or wyverns or whatever the heck you wanna call them flying reptiles to Minecraft.
