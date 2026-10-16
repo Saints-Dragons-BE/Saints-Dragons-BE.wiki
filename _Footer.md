@@ -1,5 +1,5 @@
 Navigation
-* [Main Page](https://github.com/Saints-Dragons-BE/Saints-Dragons-BE/wiki/Main-Page)
+* [Main Page](https://github.com/Saints-Dragons-BE/Saints-Dragons-BE/wiki)
 
 Getting Started
 
