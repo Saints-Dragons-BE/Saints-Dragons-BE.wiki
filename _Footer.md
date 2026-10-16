@@ -1,4 +1,4 @@
-Navigation
+## Navigation
 * [Main Page](https://github.com/Saints-Dragons-BE/Saints-Dragons-BE/wiki)
 
 Getting Started
